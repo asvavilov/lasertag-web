@@ -1,6 +1,5 @@
-# bot-app (bot-app)
+# общий клиент
 
-bot app
 
 ## Install the dependencies
 ```bash

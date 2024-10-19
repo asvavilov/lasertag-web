@@ -58,7 +58,7 @@ module.exports = configure(function (/* ctx */) {
 
       // rebuildCache: true, // rebuilds Vite/linter/etc cache on startup
 
-      publicPath: '/ronin-bot-app/',
+      publicPath: '/ronin/bot-app/',
       // analyze: true,
       // env: {},
       // rawDefine: {}

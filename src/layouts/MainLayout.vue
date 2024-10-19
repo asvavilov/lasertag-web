@@ -53,9 +53,20 @@ defineOptions({
 
 const linksList: EssentialLinkProps[] = [
   {
+    title: 'Главная',
+    caption: 'Перейти на главную',
+    link: '#/'
+  },
+  {
+    title: 'Гео',
+    caption: 'Эксперименты с публикацией геолокации',
+    link: '#/geo'
+  },
+  {
     title: 'LASERWAR',
     caption: 'Мировой лидер в производстве лазертаг-оборудования',
     icon: 'favorite',
+    target: '_blank',
     link: 'https://laserwar.ru/'
   }
 ];

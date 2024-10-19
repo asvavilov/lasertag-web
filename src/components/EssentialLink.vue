@@ -2,7 +2,7 @@
   <q-item
     clickable
     tag="a"
-    target="_blank"
+    :target="target"
     :href="link"
   >
     <q-item-section
@@ -29,6 +29,7 @@ export interface EssentialLinkProps {
   caption?: string;
   link?: string;
   icon?: string;
+  target?: string;
 };
 
 withDefaults(defineProps<EssentialLinkProps>(), {
