@@ -1,7 +1,7 @@
 const
   express = require('express'),
   serveStatic = require('serve-static'),
-	path = require('path'),
+  path = require('path'),
   port = process.env.PORT || 3002
 
 const app = express()
